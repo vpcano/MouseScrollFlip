@@ -66,7 +66,7 @@ that happens; this tiny version just logs and you re-run it).
 
 ## Run at login (optional)
 
-Save as `~/Library/LaunchAgents/com.local.mousescrollflip.plist`:
+Replace `/path/to/MouseScrollFlip` to the absolute path to the binary and save as `~/Library/LaunchAgents/com.local.mousescrollflip.plist`:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -77,7 +77,7 @@ Save as `~/Library/LaunchAgents/com.local.mousescrollflip.plist`:
   <key>Label</key><string>com.local.mousescrollflip</string>
   <key>ProgramArguments</key>
   <array>
-    <string>/Users/YOU/Code/MouseScrollFlip/MouseScrollFlip</string>
+    <string>/path/to/MouseScrollFlip</string>
   </array>
   <key>RunAtLoad</key><true/>
   <key>KeepAlive</key><true/>
